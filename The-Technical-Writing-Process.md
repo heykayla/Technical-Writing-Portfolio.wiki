@@ -7,11 +7,11 @@ This wiki article explains the process of technical writing to individuals who a
 Before diving into the technical writing process, it's essential to define what a technical writer is and what they do. 
 
 A technical writer is a person who can effectively convey and translate complex information into understandable terms for a specific audience; they write technical information clearly, concisely, objectively, and simplistically with their audience in mind. Per the [Society for Technical Communication](https://www.instructionalsolutions.com/blog/become-a-technical-writer) (STC), technical writers broadly:
-* Communicate technical or specialized topics of different industries, including computer hardware and software, engineering, finance, medical, and more. 
-* Communicate using technology, such as web pages, help files, or social media sites.
+* Communicate technical or specialized topics of different industries (e.g., medical device, information technology, engineering, finance, etc.)
+* Communicate technical information using technology, such as web pages, help files, or social media sites.
 * Provide helpful documentation that explains how to do something, regardless of how technical the task or topic is.
 
-Technical writers produce different types of technical documentation, such as:
+Technical writers produce different types of technical documentation, including and not limited to:
 * White papers
 * User guides
 * Handbooks
@@ -21,8 +21,18 @@ Technical writers produce different types of technical documentation, such as:
 # The Technical Writing Process
 Now that you've learned what a technical writer does, let's dive into the process of technical writing.
 
-## Step 1 — Identify Your Audience
-The first step in technical writing is to define who your audience is. Identifying your audience will help you understand what concepts to address, the reading level you need to write in, and what information to convey.
+## Step 1 — Identify Your Audience and Perform an Analysis
+The first step in technical writing is identifying your audience. Your audience is the intended reader(s) of your technical document. There are many types of audiences you may be writing for, such as:
+* **Experts:** Individuals who have advanced technical knowledge of the product, system, or service you are writing about.
+* **Technicians:** Individuals who carry the technical knowledge and perform, build, operate, etc., the product, system, or service you are writing about and that Experts know inside and out.
+* **Executives:** Individuals who may have minimal technical knowledge, but they make decisions on the product, system, or service you are writing about.
+* **Nonspecialists:** Individuals who do not have technical knowledge of the product, system, or service you are writing about, but they have the curiosity or desire to learn about them.
+
+After you identify your audience, you'll need to perform an audience analysis to determine your audience's characteristics; this includes:
+* Their technical background, experience, or level of training on the topic you're writing about.
+* Their expectations of what they want to learn or gain from your technical document.
+* 
+
 
 ## Step 2 — Plan Your Work
 Planning is an essential process step in technical writing as it helps you define the scope of your document and set a schedule or a deadline to complete your work. 
