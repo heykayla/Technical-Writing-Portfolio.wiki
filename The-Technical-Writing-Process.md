@@ -1,8 +1,7 @@
-Technical Writing Process
 # Purpose
 This wiki article explains the process of technical writing to individuals who are new to the field or unfamiliar with what a technical writer does.
 
-#Scope
+# Scope
 The technical writing process includes the following steps:
 1. Identifying and analyzing your audience
 2. Planning your work 
@@ -13,7 +12,7 @@ The technical writing process includes the following steps:
 7. Publish your document
 
 # The Technical Writing Process
-Let's dive into the process of technical writing.
+Let's dive into the process of technical writing:
 
 ## Step 1 — Identify and Analyze Your Audience
 The first step in technical writing is identifying your audience. Your audience is the intended reader(s) of your technical document. There are many types of audiences you may be writing for, such as:
@@ -56,7 +55,7 @@ After you've polished your document following the feedback you received from pee
 
 # Conclusion
 Technical writers are skilled communicators who help translate and convey technical concepts into laymen's terms onto paper. Creating technical documentation requires technical writers to follow a process, such as: 
-* Identifying your audience to know who you are writing for
+* Identifying and analyzing your audience to know who you are writing for and what information to write about
 * Planning your work that can help you define your document's scope and set a deadline 
 * Researching what you're writing about, which may entail online research and interviewing SMEs
 * Organizing your information by creating an outline to help structure your document
