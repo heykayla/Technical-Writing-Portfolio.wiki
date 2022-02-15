@@ -1,5 +1,5 @@
 # Purpose
-This wiki article explains the process of technical writing to individuals who are new to the field or unfamiliar with what a technical writer does.
+This wiki article explains the process of technical writing to current or aspiring technical writers.
 
 # Scope
 The technical writing process includes the following steps:
