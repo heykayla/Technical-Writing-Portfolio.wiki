@@ -8,7 +8,7 @@ The technical writing process includes the following steps:
 3. Researching the topic you're writing about
 4. Organizing your information
 5. Writing your first draft
-6. Have your technical document reviewed
+6. Having your technical document peer-reviewed
 7. Publish your document
 
 # The Technical Writing Process
@@ -36,7 +36,7 @@ Planning is an essential process step in the technical writing process. Per Kier
 * Creating a plan or schedule to help you track your progress
 
 ## Step 3 — Research What You're Writing About 
-Technical writers are typically not SMEs on the topic they are writing about. As a result, you must familiarize yourself with understanding the topic through research. The research entails reading articles or books, watching tutorials or informational videos, and interviewing SMEs with expert-level knowledge on the topic. 
+Technical writers are typically not SMEs on the topic they are writing about. As a result, you'll need to be able to familiarize yourself with understanding the topic through research. The research entails reading articles or books, watching tutorials or informational videos, and interviewing SMEs with expert-level knowledge. 
 
 ## Step 4 — Organize Your Information
 After you finish your research, it's time to evaluate the information you've collected so far and organize it in an outline. The outline will help you structure your technical document by identifying key sections, headings, and essential points on the topic you're writing about. Traditionally, depending on the technical document you are developing, it should contain an introduction, body, and conclusion; you may also need to collaborate with SMEs you've worked with to help structure your technical document. 
@@ -45,7 +45,7 @@ After you finish your research, it's time to evaluate the information you've col
 Once you've completed the steps above, you can write your first draft. Keep in mind the following rules while you're writing your first draft:
 * Ensure to place essential information is first and not last.
 * Write in active voice (e.g., Subject -> Verb -> Object), not in passive voice (e.g., Object -> Verb -> Subject); this will help you write succinctly and prevent ambiguity in your writing.
-* Use plain language; avoid using complex terms and descriptions and foreign phrases that could confuse your audience.
+* Use plain language; avoid using complex terms, descriptions, and foreign phrases that could confuse your audience.
 
 ## Step 6 — Have Your Document Reviewed and Proofread
 This process step may be iterative. Your first draft will most likely not be your last. After writing your first draft, have someone from your team or an SME peer review and proofread it. Having your technical document reviewed will help detect grammar mistakes and give you constructive feedback on further improving it.
