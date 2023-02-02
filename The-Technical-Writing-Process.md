@@ -9,7 +9,7 @@ The technical writing process includes the following steps:
 4. Organizing your information
 5. Writing your first draft
 6. Having your technical document peer-reviewed
-7. Publish your document
+7. Publishing your technical document
 
 # The Technical Writing Process
 Let's dive into the process of technical writing:
