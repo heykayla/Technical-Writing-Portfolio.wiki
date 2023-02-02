@@ -11,7 +11,7 @@ The technical writing process includes the following steps:
 6. Having your technical document peer-reviewed
 7. Publishing your technical document
 
-# Step 1 — Identify and Analyze Your Audience
+# Step 1 — Identify and analyze your audience
 The first step in technical writing is identifying your audience. Your audience is the intended reader(s) of your technical document. There are many types of audiences you may be writing for, such as:
 * **Experts:** Individuals with advanced technical knowledge of the product, system, or service you are writing about.
 * **Technicians:** Individuals who carry the technical knowledge and perform, build, operate, etc., the product, system, or service you are writing about and that Experts know inside and out.
@@ -24,7 +24,7 @@ After you identify your audience, you'll need to perform an audience analysis to
 
 Gathering the necessary data about your audience will help you structure, design, and write your technical document.
 
-# Step 2 — Plan Your Work
+# Step 2 — Plan your work
 Planning is an essential process step in the technical writing process. Per Kiernan Morgan's _Technical Writing Process_ book, the planning step includes:
 * Defining the scope of your technical document
 * Identifying your stakeholders or subject matter experts (SMEs)
