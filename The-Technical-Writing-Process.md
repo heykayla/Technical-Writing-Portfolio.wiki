@@ -60,4 +60,4 @@ The technical writing process helps technical writers produce high-quality techn
 * Having your first draft reviewed and proofread to improve it further
 * Publishing your document once it's polished
 
-The technical writing process may differ for other technical writers. There is also no set-in-stone technique or set of best practices for writing technical documentation. Technical writers may follow a different method or alter the process to fit their needs or the company. 
+The technical writing process may differ for other technical writers. There is also no set-in-stone technique for writing technical documentation. Technical writers may follow a different method or alter the process to fit their needs or the company. 
