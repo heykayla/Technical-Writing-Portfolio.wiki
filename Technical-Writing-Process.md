@@ -56,15 +56,15 @@ Planning is an essential process step in the technical writing process. Per Kier
 
 * Creating a plan or schedule to help you track your progress.
 
-# Step 3 — Research your topic 
+# Step 4 — Research your topic 
 
 Technical writers are typically not SMEs on the topic they are writing about; as a result, you'll need to conduct research. The research step can entail reading articles or books, watching tutorials or informational videos, attending demos, and interviewing SMEs. 
 
-# Step 4 — Organize your information
+# Step 5 — Organize your information
 
 After you finish your research, it's time to organize the information you've collated into an outline. The outline will help structure your document by listing your topic's sections, headings, and essential points. Traditionally, depending on the document you are creating, it should contain an introduction, body, and conclusion. Depending on the topic you're writing about, you may also need to collaborate with SMEs you've worked with to help structure your document. 
 
-# Step 5 — Write your first draft
+# Step 6 — Write your first draft
 
 Once you've completed the steps above, you can write your first draft. Keep in mind the following rules while you're writing your first draft:
 
@@ -74,11 +74,11 @@ Once you've completed the steps above, you can write your first draft. Keep in m
 
 * Use plain language; avoid using complex terms, descriptions, and foreign phrases that could confuse your audience.
 
-# Step 6 — Have your technical document peer-reviewed
+# Step 7 — Have your technical document peer-reviewed
 
 This process step may be iterative. Your first draft will most likely not be your last. After writing your first draft, have someone from your team or an SME peer review and proofread it.
 
-# Step 7 — Publish your technical document
+# Step 8 — Publish your technical document
 
 After you've polished your document following the feedback you received from peer reviews, you can publish your final draft. Examine your document's metrics periodically if online; this can help you enhance your content to garner more traffic and views. Tools such as Google Analytics can show you views per page, how long, on average, a person stays on a page, and more.
 
@@ -90,7 +90,7 @@ The technical writing process helps technical writers produce high-quality techn
 
 * Analyzing your audience to know what information you should include. 
 
-* Planning your work to help you define your document's scope, SMEs, tool requirements, and a tracking system.
+* Planning your work to help define your document's scope, SMEs, tool requirements, and a tracking system.
 
 * Researching what you're writing about.
 
