@@ -36,16 +36,13 @@ Outside work hours, I dedicate my free time to contributing to [The Good Docs Pr
 
 Throughout my time at The Good Docs Project thus far, I have been able to:
 
-* Help kickstart a style guide committee for TGDP templates. 
-
+* Help kickstart a style guide committee for The Good Docs Project templates. 
 The goal is to create a template style guide to ensure consistency across all our templates and accompanying guides. I facilitate meetings monthly with fellow contributors where we discuss and vote on style proposals. 
 
 * Form a Task Force for the templates style guide. 
-
 This Task Force is a small group I created to review all of the templates currently available in The Good Docs Project's repository and identify style discrepancies. Once the style guide is officially created and published, we'll act as the "maintainers" by periodically updating the style guide to reflect the committee's new style decisions and changes.
 
 * Produce a template and guide for the Alpaca Templates Working Group.
-
 Currently, I am in the process of finishing up the Contributing Guide Template and its accompanying guide.
 
 # Conclusion
