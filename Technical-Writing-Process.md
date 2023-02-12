@@ -26,7 +26,7 @@ The first step in technical writing is identifying your audience. Your audience 
 
 * **Experts:** Individuals with advanced technical knowledge of the product, system, or service you are writing about.
 
-* **Technicians:** Individuals who carry the technical knowledge and perform, build, operate, etc., the product, system, or service you are writing about and that Experts know inside and out.
+* **Technicians:** Individuals who carry the technical knowledge and perform, build, and operate the product, system, or service you are writing about that Experts know inside and out.
 
 * **Executives:** Individuals who may have minimal technical knowledge but make decisions on the product, system, or service you are writing about.
 
