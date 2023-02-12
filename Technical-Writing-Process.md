@@ -70,7 +70,7 @@ After you finish your research, it's time to organize the information you've col
 
 Once you've completed the steps above, you can write your first draft. Keep in mind the following rules while you're writing your first draft:
 
-* Ensure to place essential information is first and not last.
+* Ensure to place essential information first and not last.
 
 * Write in active voice (Subject -> Verb -> Object), not in passive voice (Object -> Verb -> Subject); this will help you write succinctly and prevent ambiguity in your writing.
 
@@ -82,11 +82,11 @@ This process step may be iterative. Your first draft will most likely not be you
 
 # Step 8 — Publish your technical document
 
-After you've polished your document following the feedback you received from peer reviews, you can publish your final draft. Examine your document's metrics periodically if online; this can help you enhance your content to garner more traffic and views. Tools such as Google Analytics can show you views per page, how long, on average, a person stays on a page, and more.
+After you've polished your document following the feedback you received from peer reviews, you can publish your final draft. Examine your document's metrics periodically if online; this can help you enhance your content to garner more traffic and views. Tools, such as Google Analytics, can show you views per page, how long, on average, a person stays on a page, and more.
 
 # Conclusion
 
-The technical writing process helps technical writers produce high-quality technical documentation; the method includes the following:
+The technical writing process helps technical writers produce quality documentation efficiently. The process includes the following:
 
 * Identifying your audience to know who you are writing for.
 
@@ -104,4 +104,4 @@ The technical writing process helps technical writers produce high-quality techn
 
 * Publishing your document once it's polished.
 
-The technical writing process may differ for other technical writers. There is also no set-in-stone technique for writing technical documentation. Technical writers may follow a different method or alter the process to fit their needs or the company. 
+The technical writing process described in this Wiki article is not the only technique; it may differ for other technical writers to fit their needs or the company. 
