@@ -1,6 +1,6 @@
 # Overview
 
-This wiki article explains the technical writing process. The intended audience for this article is anyone who aspires to become a technical writer. 
+This Wiki article explains the technical writing process. The intended audience for this article is anyone who aspires to become a technical writer. 
 
 The technical writing process encompasses the following steps:
 
