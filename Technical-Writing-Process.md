@@ -22,7 +22,7 @@ The technical writing process encompasses the following steps:
 
 # Step 1 — Identify your audience
 
-The first step in technical writing is identifying your audience. Your audience is the intended reader(s) of your technical document. There are many types of audiences you may be writing for, such as:
+The first step in technical writing is identifying your audience. Your audience is the intended reader(s) of your document. There are many types of audiences you may be writing for, such as:
 
 * **Experts:** Individuals with advanced technical knowledge of the product, system, or service you are writing about.
 
