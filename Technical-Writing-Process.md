@@ -42,6 +42,8 @@ After you identify your audience, you'll need to perform an audience analysis to
 
 Gathering the necessary data about your audience will help you structure, design, and write your document.
 
+To learn more about audience analysis in technical writing, check out the free [Audience Analysis](https://learn.saylor.org/course/view.php?id=368&sectionid=4323) course from Saylors Academy.
+
 # Step 3 — Plan your work
 
 Planning is an essential process step in the technical writing process. Per Kiernan Morgan's _Technical Writing Process_ book, the planning step includes:
