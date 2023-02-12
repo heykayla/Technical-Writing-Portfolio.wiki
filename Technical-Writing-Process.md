@@ -84,7 +84,7 @@ This process step may be iterative. Your first draft will most likely not be you
 
 After you've polished your document following the feedback you received from peer reviews, you can publish your final draft. Examine your document's metrics periodically if online; this can help you enhance your content to garner more traffic and views. Tools, such as Google Analytics, can show you views per page, how long, on average, a person stays on a page, and more.
 
-# Conclusion
+# Summary
 
 The technical writing process helps technical writers produce quality documentation efficiently. The process includes the following:
 
