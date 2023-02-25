@@ -1,10 +1,12 @@
 # Introduction
 
-Thank you for stopping by. This repository contains pieces of my writing work, which I hope you like. 
+Thank you for visiting my repository. I'm excited to share some of my writing work with you.
 
-Before I go over my professional background, I would like to introduce myself properly. My name is Kayla; I have been a technical writer for about three years with combined professional and educational experience. 
+Before we dive into my professional background, let me introduce myself properly. My name is Kayla, and I'm a technical writer with three years of combined professional and educational experience.
 
-I enjoy all aspects of technical writing—from the research to design phases. But what I love most about technical writing is that it allows me to develop and harness new skills and concepts. Also, technical writing gives me an outlet to help others because it enables me to explain information to audiences through effective but straightforward written communication.
+I enjoy all aspects of technical writing, from research to design, and I find it rewarding to develop and hone new skills and concepts. What I love most about technical writing is its ability to help others by explaining complex information through effective written communication.
+
+In this article, I'll share my academic and professional journey, including my professional experiences and my contributions to The Good Docs Project.
 
 # Educational background
 
