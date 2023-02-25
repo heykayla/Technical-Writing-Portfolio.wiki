@@ -6,7 +6,7 @@ Before we dive into my professional background, let me introduce myself properly
 
 I enjoy all aspects of technical writing, from research to design, and I find it rewarding to develop and hone new skills and concepts. What I love most about technical writing is its ability to help others by explaining complex information through effective written communication.
 
-In this article, I'll share my academic and professional journey, including my professional experiences and my contributions to The Good Docs Project.
+In this article, I'll share my academic and professional journey and my contributions to The Good Docs Project.
 
 # Educational background
 
