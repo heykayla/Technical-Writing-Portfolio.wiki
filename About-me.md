@@ -34,4 +34,4 @@ Additionally, I formed a Task Force for the templates style guide. This group re
 
 # Conclusion
 
-Thank you for reading this article about my background. I hope it provided insight into who I am.
+Thank you for reading this article about my background. I hope it provided insight into who I am. If you'd like to connect with me, please feel free to send me a message through [LinkedIn](https://www.linkedin.com/in/kmorales2018/).
