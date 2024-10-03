@@ -1,4 +1,4 @@
-The following steps outline and describe my approach to technical writing. From initial planning to final publication, each step is carefully managed to deliver high-quality documentation that meets the user and company needs.
+The following steps outline and describe my approach to documentation. From initial planning to final publication, each step is carefully managed to deliver high-quality documentation that meets the user and company needs.
 
 # Step 1: Gather and plan the work
 1. Meet with Product Managers and engineering leads to define the scope of product features to be documented for the upcoming release.
