@@ -6,10 +6,10 @@ The following steps outline and describe my documentation process at my current 
 3. Create Jira tickets to outline the work, specifying the subject matter experts (SMEs), reviewers, and links to relevant research resources.
 
 # Step 2: Research
-4. Review development tickets and internal Wiki articles to understand the product features.
-5. Prepare a list of questions for SMEs about the product features being documented.
-6. Interview SMEs for in-depth feature and product walkthroughs and address any gaps in knowledge.
-7. Access a staging environment to explore product features and ensure familiarity with the functionality.
+1. Review development tickets and internal Wiki articles to understand the product features.
+2. Prepare a list of questions for SMEs about the product features being documented.
+3. Interview SMEs for in-depth feature and product walkthroughs and address any gaps in knowledge.
+4. Access a staging environment to explore product features and ensure familiarity with the functionality.
 
 # Step 3: Draft the content
 1. Write the clear content using DITA XML.
