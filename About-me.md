@@ -4,7 +4,7 @@ Thank you for visiting my repository. I'm excited to share some of my writing wo
 
 Before you learn about my educational and professional background, let me introduce myself properly. My name is Kayla, and I'm a technical writer with over five years of combined professional and educational experience.
 
-I enjoy all aspects of technical writing, from research to design, and I find developing and honing new skills and concepts rewarding. What I love most about technical writing is its ability to help others by explaining complex information through effective written communication.
+I enjoy all aspects of technical writing, from research to design, and I find developing and honing new skills and concepts rewarding. 
 
 # Educational background
 
