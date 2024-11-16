@@ -9,11 +9,11 @@ The following steps outline and describe my documentation process at my current 
 1. Review development tickets and internal Wiki articles to understand the product features.
 2. Prepare a list of questions for SMEs about the product features being documented.
 3. Interview SMEs for in-depth feature and product walkthroughs and address any gaps in knowledge.
-4. Access a staging environment to explore product features and ensure familiarity with the functionality.
+4. Access a staging environment to explore product features for further familiarity and to grab screenshots.
 
 # Step 3: Draft the content
-1. Write the clear content using DITA XML.
-2. Incorporate alt-text for visuals and use inclusive language to make the content accessible.
+1. Write the content using DITA XML.
+2. Incorporate alt-text for visuals to make them accessible.
 3. Ensure content complies with the company's writing style guide for consistency in tone, voice, terminology, and formatting.
 
 # Step 4: Review and collaborate
@@ -26,7 +26,7 @@ The following steps outline and describe my documentation process at my current 
 
 # Step 6: Publish
 1. Generate the finalized documentation in both PDF and HTML formats using Heretto.
-2. Log details of the updated documentation in our version tracker, such as its part number and link to the finalized version.
+2. Log details of the updated documentation in our version tracker, such as the part number and link to the finalized version.
 3. Inform the documentation project manager of the completed updates.
-4. Send an English copy of the PDF output to the Translations team for localization.
+4. Send an English copy of the PDF output to the Translations team for localization if required.
 5. Publish the updated document, including the translated version, to our learning experience portal for user access.
