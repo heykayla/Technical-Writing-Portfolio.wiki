@@ -2,7 +2,7 @@ The following steps outline and describe my documentation process at my current 
 
 # Step 1: Gather and plan the work
 1. Meet with Product Managers and engineering leads to define the scope of product features to be documented for the upcoming release.
-2. Identify impacted documents and determine sections that require updates or new content
+2. Identify impacted documents and determine sections that require updates or new content.
 3. Create Jira tickets to outline the work, specifying the subject matter experts (SMEs), reviewers, and links to relevant research resources.
 
 # Step 2: Research
