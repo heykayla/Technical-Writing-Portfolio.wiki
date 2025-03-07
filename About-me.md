@@ -20,7 +20,7 @@ Throughout my internship, I wrote proposals to secure in-kind donations with loc
 
 To learn more about my exhibit, please check out the [Lehigh Valley Live: Got Musikfest stories? Historic Bethlehem wants to hear ’em](https://www.historicbethlehem.org/about-us/news/lehigh-valley-live-got-musikfest-stories-historic-bethlehem-wants-to-hear-em/) blog post that I co-wrote during my internship.
 
-### Cumberland Count Historical Society Internship
+### Cumberland County Historical Society Internship
 
 During my senior year in college, I secured a technical writing-focused internship at the [Cumberland County Historical Society (CCHS)](https://www.historicalsociety.com/). I was the Community Outreach intern for four months. I was tasked with creating a blog and booklet about the Historical Architectural Review Board (HARB) guidelines. The mission was to bring awareness and educate the public and local real estate agents about HARB. HARB is a committee that enforces policies and guidelines for preserving historic properties. This internship allowed me to further develop my technical writing skills and communicate technical information to a lay audience.
 
